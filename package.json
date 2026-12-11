@@ -15,7 +15,7 @@
   },
   "type": "module",
   "bin": {
-    "mc-status-mcp": "./dist/cli.js"
+    "mc-status-mcp": "dist/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
