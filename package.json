@@ -1,0 +1,66 @@
+{
+  "name": "@mc-status/mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.MiXeR54/mc-status-mcp",
+  "description": "Model Context Protocol (MCP) server for checking live Minecraft Java & Bedrock server status, player counts, MOTD, 30-day uptime, and generating embeddable status badges via MC-Status.com. No API key required.",
+  "license": "MIT",
+  "author": "MC-Status (https://www.mc-status.com)",
+  "homepage": "https://www.mc-status.com/en/api-docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MiXeR54/mc-status-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MiXeR54/mc-status-mcp/issues"
+  },
+  "type": "module",
+  "bin": {
+    "mc-status-mcp": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "minecraft",
+    "minecraft-server",
+    "mc-status",
+    "java-edition",
+    "bedrock-edition",
+    "server-status"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "check-types": "tsc --noEmit",
+    "test": "npm run build && node --test scripts/*.test.mjs",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.3"
+  }
+}

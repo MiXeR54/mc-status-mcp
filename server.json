@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MiXeR54/mc-status-mcp",
+  "title": "MC-Status Minecraft Server Status",
+  "description": "Live Minecraft Java & Bedrock server status, players, MOTD, 30-day uptime, and status badges.",
+  "websiteUrl": "https://www.mc-status.com/en/api-docs",
+  "repository": {
+    "url": "https://github.com/MiXeR54/mc-status-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@mc-status/mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
